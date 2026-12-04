@@ -21,10 +21,12 @@
 
 ## Técnico e projeto
 - [ ] Converter o GDD v1.0.0 (PDF) para Markdown e revisar inconsistências
-- [ ] Escolher licenças específicas (código, texto/roteiro, arte)
-- [ ] Escrever o README com a seção sobre IA
+- [x] ~~Escolher licenças específicas (código, texto/roteiro, arte)~~ (resolvido: decisões 16 e 17)
+- [x] ~~Escrever o README com a seção sobre IA~~ (resolvido: decisão 18)
 - [ ] Montar protótipo mínimo: 1 cena, 1 combate, salvamento local
 - [ ] Validar o sistema em papel antes de codificar
+
+- [ ] Validar o uso das pastas `art/` e `tools/` (mantidas por enquanto, sem uso); decidir se ficam ou saem
 
 ## Sem prazo
 Tempo disponível indefinido; trabalho nos momentos livres.

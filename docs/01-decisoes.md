@@ -20,6 +20,10 @@
 | 13 | Licença | Sistema aberto com derivados abertos; texto, roteiro e arte sem uso comercial |
 | 14 | IA no projeto | Só recursos gratuitos; README declara uso de IA com revisão humana e que nenhuma arte foi feita com IA |
 | 15 | Repositório | Público: https://github.com/AntunesLeandro/ofuscados-rpg |
+| 16 | Licença do código (04/12/2026) | GPL-3.0 para `src/` e `tools/` (arquivo `LICENSE`); derivados permanecem abertos |
+| 17 | Licença do conteúdo (04/12/2026) | CC BY-NC-SA 4.0 para texto, roteiro, documentação, dados narrativos e arte em `docs/`, `data/` e `art/` (arquivo `LICENSE-CONTENT.md`); sem fins comerciais |
+| 18 | README (04/12/2026) | Seção sobre uso de IA já escrita (ajuda de IA, revisão humana, nenhuma arte feita com IA) |
+| 19 | Pastas do repositório (04/12/2026) | `art/` e `tools/` mantidas por enquanto, sem uso; validar no futuro se ficam ou saem (ver `05-pendencias.md`) |
 
 ## Inclinações (não definitivas)
 - Não ter sistema de infecção (não condiz com a proposta).
