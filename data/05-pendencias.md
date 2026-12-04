@@ -1,0 +1,30 @@
+# 05 — Pendências
+
+> Questões em aberto e próximos passos. Ao resolver um item, mova a decisão para `01-decisoes.md` e apague daqui.
+
+## Design
+- [ ] Definir como cada referência se aplica ao sistema
+- [ ] Confirmar a decisão sobre o sistema de infecção (inclinação: não ter)
+- [ ] Definir o sistema de dados (2d6 ou outro)
+- [ ] Definir a lista completa de atributos e faixas (mín./máx.)
+- [ ] Definir ações do combate e economia de ação
+- [ ] Repensar o peso da iniciativa no 1v1
+- [ ] Definir talentos reais (os atuais são só exemplos) e suas condições
+- [ ] Avaliar custo de complexidade, balanceamento e implementação de IA para NPCs
+- [ ] Definir curva de XP e ritmo dos 8 níveis
+- [ ] Definir como o jogador define a HUM inicial
+
+## Narrativa
+- [ ] Estrutura geral (atos, locais, personagens, chefes)
+- [ ] Outras formas de "se perder" e virar ser de luz
+- [ ] Título definitivo
+
+## Técnico e projeto
+- [ ] Converter o GDD v1.0.0 (PDF) para Markdown e revisar inconsistências
+- [ ] Escolher licenças específicas (código, texto/roteiro, arte)
+- [ ] Escrever o README com a seção sobre IA
+- [ ] Montar protótipo mínimo: 1 cena, 1 combate, salvamento local
+- [ ] Validar o sistema em papel antes de codificar
+
+## Sem prazo
+Tempo disponível indefinido; trabalho nos momentos livres.

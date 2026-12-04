@@ -1,0 +1,35 @@
+# 00 — Visão
+
+> Resumo de 1 página. Fonte de contexto geral do projeto. Atualize só quando a visão mudar.
+
+## O jogo
+- **Título:** Ofuscados (provisório)
+- **Gênero:** RPG de texto para navegador, single player, 100% texto
+- **Tom:** dark fantasy melancólico e desesperançoso; sem personagens 100% bons ou maus
+- **Escopo:** mediano (~6h de jogo); pode começar menor
+- **Salvamento:** local, no navegador
+
+## Premissa
+Inversão luz/trevas: a luz é perigosa e a escuridão é segura. Um evento transformou várias pessoas em **seres de luz**, e o mundo passou a viver nas sombras.
+
+## Pilares
+1. **Narrativa de impacto** que leve o jogador a filosofar (práxis filosófica). Mensagem sutil, nada direta, sem linguajar robusto.
+2. **Sensação old school:** travar em seções e perseverar; sem facilitações nem decisões de design modernas que quebrem a imersão.
+3. **Escolhas com consequência**, inclusive por atributos baixos; builds variadas e incentivo a rejogar.
+4. **Mistura de narrativo e mecânico:** diálogo e escolhas (estilo Choice of Games / Disco Elysium) com combate, loot e builds (estilo MUD).
+5. **Easter eggs**, no jogo ou no código-fonte.
+
+## Referências
+| Área | Referências |
+|---|---|
+| Dark fantasy | Melancolia, desesperança, moralidade cinzenta |
+| Horror | Lovecraftiano (limite humano diante do metafísico/inenarrável) |
+| Ficção científica | Soviética (Solaris, Stalker, Dostoiévski) |
+| Cinema | Midsommar (terror de dia, sob o sol) |
+| RPGs | Divinity Original Sin 1 e 2, Baldur's Gate 3, Disco Elysium, Undertale (subversão, easter eggs), RPGs old school de SNES/PS1 |
+| Filosofia | Hegel, Marx, Schopenhauer, Nietzsche, Camus, Sartre, Platão |
+
+> **A definir:** como cada referência se aplica ao sistema (ver `05-pendencias.md`).
+
+## Temas
+Economia, sociedade, política, cultura e história. **Sem mensagem política direta.**
