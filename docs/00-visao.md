@@ -6,7 +6,8 @@
 - **Título:** Ofuscados (provisório)
 - **Gênero:** RPG de texto para navegador, single player, 100% texto
 - **Tom:** dark fantasy melancólico e desesperançoso; sem personagens 100% bons ou maus
-- **Escopo:** mediano (~6h de jogo); pode começar menor
+- **Escopo:** mediano (~6h de jogo, 8 níveis, múltiplos finais); protótipo de ~2h (níveis 1 a 3); pode começar menor
+- **Resumo executivo:** ver `one-pager.md` (logline, loop central, pilares e fora de escopo)
 - **Salvamento:** local, no navegador
 
 ## Premissa
@@ -18,6 +19,11 @@ Inversão luz/trevas: a luz é perigosa e a escuridão é segura. Um evento tran
 3. **Escolhas com consequência**, inclusive por atributos baixos; builds variadas e incentivo a rejogar.
 4. **Mistura de narrativo e mecânico:** diálogo e escolhas (estilo Choice of Games / Disco Elysium) com combate, loot e builds (estilo MUD).
 5. **Easter eggs**, no jogo ou no código-fonte.
+
+## Fora de escopo
+Multiplayer, combate em grupo ou com aliados controláveis, IA complexa de NPCs, mapa aberto, grinding, mensagem explícita ou doutrinária.
+
+> Os pilares do `one-pager.md` (v0.1) são uma versão mais detalhada e com "o que proíbe"; os dois conjuntos precisam ser reconciliados (ver `05-pendencias.md`).
 
 ## Referências
 | Área | Referências |

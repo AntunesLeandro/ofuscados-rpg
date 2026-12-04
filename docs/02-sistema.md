@@ -7,7 +7,7 @@
 - A cada nível, ganha um ou mais pontos para distribuir.
 - Sem mínimo/máximo definidos. Atributos baixos devem ter consequências, boas ou ruins.
 - Sem atributo-chave obrigatório; não deve ser possível maximizar tudo (incentiva rejogar).
-- Atributos citados: FOR, DES, AST (Astúcia), HUM (Humanidade). Lista completa: **a definir**.
+- Atributos citados: FOR, DES, AST (Astúcia), HUM (Humanidade) e CON (citado no `one-pager.md`, função ainda não descrita). Lista completa: **a definir**.
 
 | Sigla | Função conhecida |
 |---|---|
@@ -32,6 +32,10 @@
 ## Progressão
 - 8 níveis; XP fixo e único por evento.
 - Ganhar nível é recompensa importante: ritmo e balanceamento precisam de atenção.
+
+## Rolagem (proposta do one-pager v0.1, não validada)
+- 2d6 + atributo, com resultado em três níveis. Os limiares e o significado de cada nível: **a definir**.
+- HUMANIDADE é oculta e se desgasta, abrindo ou fechando talentos.
 
 ## Combate
 - 1v1; rounds com turno para todos, por iniciativa rolada a cada rodada (AST).

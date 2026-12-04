@@ -3,7 +3,7 @@
 > Plataforma, ferramentas e convenções. Itens marcados **(proposta)** ainda não foram decididos.
 
 ## Plataforma
-- Jogo de navegador, single player, 100% texto.
+- Jogo de navegador, single player, 100% texto (mobile-first).
 - Salvamento local no navegador.
 
 ## Ferramentas
@@ -12,23 +12,25 @@
 
 ## Repositório
 - https://github.com/AntunesLeandro/ofuscados-rpg (público, open source)
-- README deve ter seção breve: projeto desenvolvido com ajuda de IA, todo conteúdo revisado por humanos, nenhuma arte feita com IA.
+- O README já traz a seção sobre IA: projeto desenvolvido com ajuda de IA, todo conteúdo revisado por humanos, nenhuma arte feita com IA.
 
-## Licenciamento desejado
-- Componentes do sistema: livre acesso, com derivados também abertos.
-- Texto, roteiro e arte: sem uso comercial (só retransmitidos sem fins lucrativos).
-- **A definir:** licenças específicas (ver `05-pendencias.md`).
+## Licenciamento
+- **Código** (`src/`, `tools/`): GPL-3.0 (arquivo `LICENSE`). Livre para usar, estudar e modificar; derivados permanecem abertos.
+- **Conteúdo** (texto, roteiro, documentação, dados narrativos, arte em `docs/`, `data/`, `art/`): CC BY-NC-SA 4.0 (arquivo `LICENSE-CONTENT.md`). Sem fins comerciais; só retransmitido sem fins lucrativos.
 
-## Estrutura de pastas **(proposta)**
+## Estrutura de pastas
 ```
 ofuscados-rpg/
 ├── README.md
 ├── LICENSE
-├── docs/          # estes arquivos 00 a 05
+├── LICENSE-CONTENT.md
+├── docs/          # documentação de design (00 a 05), one-pager e changelog
 ├── data/          # talentos, inimigos, itens, cenas (JSON ou MD)
 ├── src/           # código do jogo
-└── assets/        # estilos e recursos
+├── tools/         # scripts de apoio (simulação, balanceamento, validação)
+└── art/           # arte
 ```
+- `art/` e `tools/` estão mantidas por enquanto, sem uso. Ponto de validação futura: decidir se ficam ou saem (ver `05-pendencias.md`).
 
 ## Convenções **(proposta)**
 - Dados separados do código.

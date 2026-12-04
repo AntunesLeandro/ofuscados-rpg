@@ -27,4 +27,4 @@
 
 ## Inclinações (não definitivas)
 - Não ter sistema de infecção (não condiz com a proposta).
-- Sistema baseado em 2d6 (aceita sugestões).
+- Sistema baseado em 2d6 + atributo, com resultado em três níveis (proposto no `one-pager.md` v0.1; aceita sugestões; não validado).

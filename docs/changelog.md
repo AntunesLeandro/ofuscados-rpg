@@ -2,6 +2,13 @@
 
 Diário curto do que foi feito e decidido, do mais recente para o mais antigo.
 
+## 2026-12-04
+
+- Documentos de design 00 a 05 adicionados em `docs/`.
+- Decisões 16 a 19 registradas em `01-decisoes.md` (licenças, README, pastas `art/` e `tools/`).
+- `04-tecnico.md` atualizado com a estrutura real de pastas e as licenças.
+- Pendências revisadas; reconciliação com o `one-pager.md` (2d6 + atributo, CON, Dureza e Desistência, pilares) registrada em `05-pendencias.md`.
+
 ## 2026-11-28
 
 - Repositório criado.
