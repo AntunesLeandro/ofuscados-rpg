@@ -2,6 +2,12 @@
 
 Diário curto do que foi feito e decidido, do mais recente para o mais antigo.
 
+## 2026-12-05
+
+- Sistema de dados fechado: 2d6 + modificador contra Dificuldade, com resultado de três níveis (decisão 20).
+- Atributos definidos: FOR, DES, AST e CON visíveis, HUM oculta; escala 1 a 6 (decisões 21 a 23). HUMANIDADE passa a ser por faixas e instável (decisões 8 e 9 atualizadas).
+- `02-sistema.md`, `05-pendencias.md` e a linha do sistema no `one-pager.md` ajustados.
+
 ## 2026-12-04
 
 - Documentos de design 00 a 05 adicionados em `docs/`.

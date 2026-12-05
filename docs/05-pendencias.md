@@ -24,13 +24,16 @@
 - [ ] Estrutura geral (atos, locais, personagens, chefes)
 - [ ] Outras formas de "se perder" e virar ser de luz
 - [ ] Título definitivo
+- [ ] Nome dos seres de luz
+- [ ] Protagonista: nome fixo ou escolhido pelo jogador
+- [ ] Encaixar Dureza e Desistência (one-pager) nas formas de "se perder" e nas faixas de HUM
 
 ## Técnico e projeto
 - [ ] Converter o GDD v1.0.0 (PDF) para Markdown e revisar inconsistências
-- [ ] Escolher licenças específicas (código, texto/roteiro, arte)
-- [ ] Escrever o README com a seção sobre IA
+- [ ] Reconciliar pilares e escopo entre `00-visao.md` e `one-pager.md` (hoje são dois conjuntos diferentes)
 - [ ] Montar protótipo mínimo: 1 cena, 1 combate, salvamento local
 - [ ] Validar o sistema em papel antes de codificar
+- [ ] Validar o uso das pastas `art/` e `tools/` (mantidas por enquanto, sem uso); decidir se ficam ou saem
 
 ## Sem prazo
 Tempo disponível indefinido; trabalho nos momentos livres.

@@ -1,6 +1,6 @@
 # One-Pager: Ofuscados *(título provisório)*
 
-*Versão 0.1 · 28/11/2026*
+*Versão 0.1 · 28/11/2026 (linha do sistema atualizada em 05/12/2026)*
 
 **Gênero:** RPG de texto single player, dark fantasy com horror cósmico
 **Plataforma:** navegador (mobile-first), 100% texto, save local automático
@@ -26,7 +26,7 @@ Sobreviver sem ser herói, decidir sem saber o que é certo e sentir a própria 
 
 ## Sistema em uma linha
 
-2d6 + atributo (FOR, DES, AST, CON) com resultado de três níveis; **HUMANIDADE oculta** que se desgasta e abre ou fecha talentos; 8 níveis; combate 1v1 por turnos.
+2d6 + modificador de atributo (FOR, DES, AST, CON) contra uma Dificuldade, com resultado de três níveis; **HUMANIDADE oculta** e instável (sobe e desce por escolhas), que abre ou fecha talentos; 8 níveis; combate 1v1 por turnos.
 
 ## Diferenciais
 
