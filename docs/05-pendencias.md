@@ -5,32 +5,32 @@
 ## Design
 - [ ] Definir como cada referência se aplica ao sistema
 - [ ] Confirmar a decisão sobre o sistema de infecção (inclinação: não ter)
-- [ ] Definir o sistema de dados (o one-pager v0.1 propõe 2d6 + atributo, resultado em três níveis; validar ou trocar)
-- [ ] Definir a lista completa de atributos e faixas (mín./máx.)
 - [ ] Definir ações do combate e economia de ação
+- [ ] Confirmar a interpretação do ataque: acertar = 2d6 + modificador contra a defesa; dano separado, só se acertou
 - [ ] Repensar o peso da iniciativa no 1v1
 - [ ] Definir talentos reais (os atuais são só exemplos) e suas condições
 - [ ] Avaliar custo de complexidade, balanceamento e implementação de IA para NPCs
 - [ ] Definir curva de XP e ritmo dos 8 níveis
-- [ ] Definir como o jogador define a HUM inicial
-- [ ] Definir a função de CON e se entra na lista final de atributos
+- [ ] Definir como o jogador define a HUM inicial (por escolhas narrativas no início)
+- [ ] Definir a escala de Dificuldade dos testes compostos (soma de dois modificadores vai de −4 a +6; o simples, de −2 a +3)
+- [ ] Armas: definir identidade e impacto na gameplay (dano, traços, famílias) após fechar atributos, ações de combate e dano; ainda não se definiu se terão dado de dano próprio
+- [ ] HUM: definir faixas (baixa demais, média, alta demais), dano em humanos com HUM alta (menor ou igual) e multiplicadores de dano e de dano recebido em cada faixa
+- [ ] Confirmar os pontos iniciais (6) e por nível (1), e se o nível soma ou não na rolagem (proposta: não soma)
+- [ ] Definir os empecilhos exatos de atributo 1 ou 2 (os atuais são exemplos)
+- [ ] Decidir se a HUM entra em testes empáticos e frios como ±1 oculto por faixa, aplicado ao total do composto (proposta)
+- [ ] Reduzir funções universais de AST e CON: percepção e reação compostas, PV com base fixa e bônus pequeno de CON (propostas)
 
 ## Narrativa
 - [ ] Estrutura geral (atos, locais, personagens, chefes)
 - [ ] Outras formas de "se perder" e virar ser de luz
 - [ ] Título definitivo
-- [ ] Nome dos seres de luz
-- [ ] Protagonista: nome fixo ou escolhido pelo jogador
-- [ ] Encaixar Dureza e Desistência (one-pager) nas formas de "se perder"
 
 ## Técnico e projeto
 - [ ] Converter o GDD v1.0.0 (PDF) para Markdown e revisar inconsistências
-- [ ] Reconciliar pilares e escopo entre `00-visao.md` e `one-pager.md` (hoje são dois conjuntos diferentes)
-- [x] ~~Escolher licenças específicas (código, texto/roteiro, arte)~~ (resolvido: decisões 16 e 17)
-- [x] ~~Escrever o README com a seção sobre IA~~ (resolvido: decisão 18)
+- [ ] Escolher licenças específicas (código, texto/roteiro, arte)
+- [ ] Escrever o README com a seção sobre IA
 - [ ] Montar protótipo mínimo: 1 cena, 1 combate, salvamento local
 - [ ] Validar o sistema em papel antes de codificar
-- [ ] Validar o uso das pastas `art/` e `tools/` (mantidas por enquanto, sem uso); decidir se ficam ou saem
 
 ## Sem prazo
 Tempo disponível indefinido; trabalho nos momentos livres.
