@@ -7,6 +7,7 @@
 - [ ] Confirmar a decisão sobre o sistema de infecção (inclinação: não ter)
 - [ ] Definir ações do combate e economia de ação
 - [ ] Confirmar a interpretação do ataque: acertar = 2d6 + modificador contra a defesa; dano separado, só se acertou
+- [ ] Definir dano, defesa e vida (PV)
 - [ ] Repensar o peso da iniciativa no 1v1
 - [ ] Definir talentos reais (os atuais são só exemplos) e suas condições
 - [ ] Avaliar custo de complexidade, balanceamento e implementação de IA para NPCs
