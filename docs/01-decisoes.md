@@ -28,6 +28,8 @@
 | 21 | Atributos (05/12/2026) | Visíveis: FOR, DES, AST, CON; HUM oculta e fora dos pontos de distribuição. Sem PRE (AST cobre lábia e negociação). Escala 1 a 6, modificador = atributo − 3 (−2 a +3) (não validado) |
 | 22 | Testes compostos (05/12/2026) | Um teste pode somar os modificadores de dois atributos, com o par variando conforme a cena; a escala de D dos compostos fica pendente |
 | 23 | Atributo baixo (05/12/2026) | Atributo 1 ou 2 traz empecilho oculto; não é possível maximizar tudo (soma final ≈ 17 de 24, a confirmar na definição da progressão) (não validado) |
+| 24 | Combate narrativo (06/12/2026) | Menu de ações com rótulo mecânico fixo: o efeito depende do rótulo, o texto é só sabor. Etiquetas de cena combináveis (~15, por tipo de efeito) alteram D, liberam ações de cena e geram o texto do menu; abertura da luta, textos de resultado, ponte entre rounds e beats de diálogo são escritos à mão. Beats (diálogo e testes simples ou compostos entre rounds) só por gatilho do autor, sem ação "Falar" no menu. Poucas lutas, mais densas (não validado) |
+| 25 | Conceito de design (06/12/2026) | O jogo deve atrair leitores, além de jogadores: narrativa fluida e conectada, não só um menu de ações genéricas. Vale como critério para todas as decisões de design |
 
 ## Inclinações (não definitivas)
 - Não ter sistema de infecção (não condiz com a proposta).
