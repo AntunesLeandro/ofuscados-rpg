@@ -1,12 +1,13 @@
 # 02 — Sistema de jogo
 
-> Regras e mecânicas. **Nada aqui foi validado, testado ou balanceado.** Itens marcados "A definir" estão em `05-pendencias.md`.
+> Regras e mecânicas. **Nada aqui foi validado, testado ou balanceado**, salvo onde indicado (simulações simplificadas). Itens marcados "A definir" estão em `05-pendencias.md`.
 
 ## Resolução de testes (não validado)
 - Rolagem: 2d6 + modificador do atributo, comparada a uma Dificuldade (D). D padrão = 7; testes fáceis ou brutais variam de 5 a 11.
 - Resultado: abaixo de D = falha; de D a D+2 = sucesso com custo; D+3 ou mais = sucesso pleno.
-- Teste composto: 2d6 + soma dos modificadores de dois atributos, com o par variando conforme a cena. A escala de D dos compostos está a definir (o modificador simples vai de −2 a +3; o composto, de −4 a +6).
-- No combate, a defesa do alvo pode servir de D para o ataque (a definir).
+- Teste composto (decisões 22 e 27): 2d6 + soma dos modificadores de dois atributos, com o par variando conforme a cena. Em ação de cena com abordagem, o par é AST + o atributo da abordagem (DES furtiva, FOR bruta, CON paciente).
+- Duas escalas de dificuldade: **simples** (1 atributo, D padrão 7) e **composta** (2 atributos, D padrão 8, ou seja, simples +1; os degraus de dificuldade seguem os do teste simples).
+- No combate, a defesa do alvo pode servir de D para o ataque (a definir; ver `05-pendencias.md`).
 
 ### Referência de cálculo (probabilidades de 2d6 + mod; não validado)
 | Mod (atributo) | Acerta (D7) | Pleno (D7) | Só custo (D7) | Acerta (D9) | Pleno (D9) |
@@ -19,6 +20,21 @@
 | +3 (6) | 91,7% | 58,3% | 33,3% | 72,2% | 27,8% |
 
 Leitura: efeitos de custo ocorrem em 33–44% dos acertos para qualquer build; efeitos de pleno só são frequentes com mod +2 ou mais. O custo define a identidade de uma arma para a maioria dos jogadores; o pleno recompensa a especialização.
+
+### Referência do teste composto (D8; não validado)
+| Soma dos mods | Falha | Custo | Pleno |
+|---|---|---|---|
+| −4 | 97,2% | 2,8% | 0% |
+| −2 | 83,3% | 16,7% | 0% |
+| 0 | 58,3% | 33,4% | 8,3% |
+| +1 | 41,7% | 41,7% | 16,7% |
+| +2 | 27,8% | 44,4% | 27,8% |
+| +3 | 16,7% | 41,7% | 41,7% |
+| +4 | 8,3% | 33,4% | 58,3% |
+| +5 | 2,8% | 25,0% | 72,2% |
+| +6 | 0% | 16,7% | 83,3% |
+
+Premissa a revisar: a escala foi centrada em atributo médio ≈ 3,5, mas a média é 2,5 no início e ≈ 4,25 no fim (soma 10 e 17 de 24). No início, o composto com atributos 2,5 + 2,5 (soma −1) tem 27,8% de sucesso; com 3 + 3, 41,7%; com 4 + 4, 72,2%. Revisar na definição da progressão.
 
 ## Atributos (não validado)
 - Escala 1 a 6; modificador = atributo − 3 (−2 a +3). Piso 1.
@@ -56,11 +72,10 @@ Leitura: efeitos de custo ocorrem em 33–44% dos acertos para qualquer build; e
 ## Combate
 
 ### Estrutura
-- 1v1; rounds com turno para todos, por iniciativa rolada a cada rodada (AST).
+- 1v1; rounds com turno para todos, por iniciativa rolada a cada rodada (AST). Iniciativa mantida (decisão 29); peso baixo em simulação simplificada, a reavaliar com dano e PV reais (ver referência abaixo).
 - Inimigos: tabela ponderada; chefes com regras condicionais.
 - Combate contra humanos e contra seres de luz.
 - Derrota: ver decisão 7 em `01-decisoes.md`.
-- Preocupação: no 1v1, quem age primeiro tende a vencer; repensar o peso da iniciativa.
 
 ### Combate narrativo (decisão 24; não validado)
 - O menu tem ações com **rótulo mecânico** fixo (ex.: `[Atacar]`), sempre na mesma posição. O efeito depende do rótulo, nunca do texto.
@@ -72,21 +87,47 @@ Leitura: efeitos de custo ocorrem em 33–44% dos acertos para qualquer build; e
 - O histórico entra como **estado inicial** da luta (ex.: poupou o inimigo antes, chegou ferido).
 - Lutas em menor número e mais densas.
 
-### Ações do turno (a definir)
-- **Atacar** é a única ação confirmada. As demais ainda não estão definidas.
-- Critérios para as ações: coesas narrativamente (cabem como prosa), respeitam as regras do sistema, dão papel ativo a CON e AST, e as armas mudam o resultado de custo e pleno.
-- Candidatas em discussão (proposta, nenhuma decidida, não validado):
+### Fluxo do round (decisões 26, 28 e 29; não validado)
+1. O inimigo sorteia sua ação na tabela ponderada; se for perigosa, ela é **anunciada em prosa** (intenção anunciada).
+2. O jogador declara um **menor** opcional (no máximo um) e uma **ação**.
+3. Rola-se a iniciativa (AST), a cada round.
+4. Na ordem da iniciativa, cada um resolve seu turno. No turno do jogador, o menor resolve **antes** da ação.
+5. Esquivar e Aguentar resolvem quando o golpe do inimigo resolve, independentemente da ordem.
+6. Ponte narrativa entre rounds.
 
-| Ação | Atributo | Efeito proposto |
-|---|---|---|
-| Esquivar | DES | Custo: próximo ataque inimigo −1. Pleno: −2 |
-| Aguentar | CON | Custo: próximo dano recebido −1. Pleno: −2 (valores a calibrar com o dano) |
-| Estudar | AST | Custo: Brecha no inimigo. Pleno: Brecha e revela a próxima ação dele (sorteio da tabela ponderada feito um turno antes) |
-| Usar item | nenhum | Sempre funciona; gasta o turno |
-| Fugir | DES | Custo: foge com consequência. Pleno: foge limpo. Chefes: impossível (a definir) |
-
-- **Brecha** (proposta): marcador em qualquer personagem; o próximo ataque contra quem o tem ganha +2, e o marcador é consumido ao atacar.
+### Ações do turno (decisões 26 e 28; não validado)
+- **Ações (uma por round):** Atacar, Esquivar, Aguentar.
+- **Atacar** (FOR ou DES conforme a arma): dano; a arma define o efeito de custo e de pleno.
+- **Esquivar** (DES): só contra golpe anunciado esquivável. Sucesso evita o golpe; custo deixa Brecha em você; pleno dá Brecha ao inimigo. Falha: o golpe é resolvido normalmente.
+- **Aguentar** (CON): só com condição ativa em você (ex.: Ofuscado, ilustrativo). Custo remove a condição; pleno remove e ignora o próximo efeito colateral.
+- **Menor (opcional, no máximo um por round):**
+  - **Estudar** (AST): só contra ações não anunciadas (chefes). Custo: Brecha no inimigo. Pleno: revela a próxima ação e ativa uma etiqueta oculta do inimigo (prevista no orçamento da luta, sem texto novo de ação de cena). Etiquetas podem alterar o D (ex.: Luz forte: D+2).
+  - **Item:** consumíveis (inventário: cura, remoção de efeitos, outros) ou contextuais (itens da cena, via etiquetas). Sempre funcionam. Outros itens existem só na narrativa. Itens são complementares, não definidores (proposta: contextuais contam no orçamento de ações de cena; consumíveis raros; efeito nunca acima do pleno da ação equivalente).
+- **Fugir:** só como ação de cena (etiqueta de rota de fuga); impossível contra chefes.
+- **Regra para inimigos (proposta, a calibrar no ponto 5):** o golpe anunciado deve valer pelo menos o dobro do golpe normal; abaixo disso, Esquivar não compensa frente a Atacar.
+- **Brecha** (proposta): marcador em qualquer personagem; o próximo ataque contra quem o tem ganha +2, e o marcador é consumido ao atacar. Valor a confirmar com o dano.
 - **Armas por famílias com traço** (proposta, não validada): cada família define o que custo e pleno significam no ataque. Ilustração: Leve (DES; custo: dano −1; pleno: Brecha no alvo), Pesada (FOR; custo: Brecha em você; pleno: dano +1), Distância (DES; custo: gasta munição; pleno: próximo ataque inimigo −1).
 
+### Emboscada (decisão 27; não validado)
+- Existe só quando a cena tem a etiqueta correspondente (ação de cena do jogador ou marca do autor para o inimigo). O jogador não embosca chefes; emboscada de chefe contra o jogador é abertura escrita à mão, sem teste.
+- **Jogador emboscando:** teste composto (AST + atributo da abordagem: DES furtiva, FOR bruta, CON paciente). Pleno: golpe de abertura com Brecha. Custo: golpe de abertura sem Brecha. Falha: o inimigo percebe e age primeiro no round 1, sem rolar iniciativa. O jogador pode ignorar a emboscada e usar Atacar normal.
+- **Inimigo emboscando:** só quando o autor marca; teste simples de AST do jogador, com D vindo das etiquetas (escuro, barulho, luz forte, inimigo furtivo). Pleno: Brecha no inimigo. Custo: luta normal. Falha: golpe de abertura do inimigo com Brecha. Basta escrever duas aberturas por emboscada (normal e emboscado).
+- Gancho temático (ilustrativo): seres de luz denunciam a posição no escuro (D menor para detectá-los à noite) e cegam de dia (D maior para o jogador).
+- Valor do golpe de abertura: a definir no ponto 5.
+
+### Referência de simulação: peso da iniciativa (decisão 29; não validado)
+Modelo simplificado: os dois só usam Atacar, mod 0, D7, custo = 1 de dano, pleno = 2 de dano + Brecha (+2 no próximo ataque contra o alvo), PV iguais, iniciativa rolada por round (2d6 + mod AST de cada lado), 60 mil lutas por linha. Chance de vitória (%) do lado com mais AST:
+
+| | PV 10 (≈10 rounds) | PV 6 (≈6 rounds) | PV 4 (≈4 rounds) |
+|---|---|---|---|
+| Sempre primeiro (extremo) | 54,2 | 55,5 | 57,1 |
+| AST igual | 50,0 | 49,8 | 50,0 |
+| AST +1 | 50,6 | 50,8 | 51,7 |
+| AST +2 | 51,8 | 52,1 | 53,0 |
+| AST +3 | 52,6 | 53,1 | 54,4 |
+| Resolução simultânea (empate) | 45,6 (7,9) | 44,7 (10,4) | 43,0 (13,5) |
+
+Leitura: o peso da ordem cresce em lutas curtas; AST dá pouco por iniciativa. Ação dupla entre rounds (50% das viradas) dá o mesmo número esperado de ações aos dois lados. Limites: sem anúncio, golpe de dano maior, chefes nem defesa. Repetir com o sistema completo.
+
 ### A definir
-Ações do turno, economia de ação (propostas: 1 ação por turno; 1 ação + 1 menor; postura + 1 ação), dano, defesa, PV, armas, catálogo de etiquetas e orçamento por tipo de luta.
+Dano, defesa e PV (ponto 5: interpretação do ataque e da defesa, dano e PV, multiplicadores da HUM), valor da Brecha, armas, golpe de abertura da emboscada, catálogo de etiquetas e orçamento por tipo de luta. Detalhes em `05-pendencias.md`.
