@@ -1,6 +1,6 @@
 # 02 — Sistema de jogo
 
-> Regras e mecânicas. **Nada aqui foi validado, testado ou balanceado**, salvo onde indicado (simulações simplificadas). Itens marcados "A definir" estão em `05-pendencias.md`.
+> Regras e mecânicas. **Nada aqui foi validado, testado ou balanceado**; as probabilidades das tabelas são cálculos, não testes de jogo. Todas as regras marcadas "não validado" são passíveis de rediscussão e reavaliação. Itens marcados "A definir" estão em `05-pendencias.md`.
 
 ## Resolução de testes (não validado)
 - Rolagem: 2d6 + modificador do atributo, comparada a uma Dificuldade (D). D padrão = 7; testes fáceis ou brutais variam de 5 a 11.
@@ -19,7 +19,7 @@
 | +2 (5) | 83,3% | 41,7% | 41,7% | 58,3% | 16,7% |
 | +3 (6) | 91,7% | 58,3% | 33,3% | 72,2% | 27,8% |
 
-Leitura: efeitos de custo ocorrem em 33–44% dos acertos para qualquer build; efeitos de pleno só são frequentes com mod +2 ou mais. O custo define a identidade de uma arma para a maioria dos jogadores; o pleno recompensa a especialização.
+Leitura: com D7, efeitos de custo ocorrem em 25% a 44% das rolagens, o que equivale a cerca de 36% (mod +3) a 90% (mod −2) dos acertos. Efeitos de pleno só são frequentes com mod +2 ou mais. O custo define a identidade de uma arma para a maioria dos jogadores; o pleno recompensa a especialização.
 
 ### Referência do teste composto (D8; não validado)
 | Soma dos mods | Falha | Custo | Pleno |
@@ -39,7 +39,7 @@ Premissa a revisar: a escala foi centrada em atributo médio ≈ 3,5, mas a méd
 ## Atributos (não validado)
 - Escala 1 a 6; modificador = atributo − 3 (−2 a +3). Piso 1.
 - Visíveis: FOR, DES, AST, CON. HUM é oculta e fica fora dos pontos de distribuição; a HUM inicial vem de escolhas narrativas no começo do jogo.
-- Pontos iniciais: 6 acima do piso; 1 ponto por subida de nível (proposta, a confirmar na definição da progressão). Soma final ≈ 17 de 24.
+- Pontos iniciais: 6 acima do piso; 1 ponto por subida de nível (proposta, a confirmar na definição da progressão). Soma final ≈ 17 de 24, valor que supõe 7 subidas, do nível 1 ao 8.
 - Sem atributo-chave obrigatório; não é possível maximizar tudo (incentiva rejogar).
 - Atributo 1 ou 2 traz empecilho oculto (os exemplos abaixo são ilustrativos).
 
@@ -55,79 +55,72 @@ Premissa a revisar: a escala foi centrada em atributo médio ≈ 3,5, mas a méd
 - Baixa demais: mais dano em humanos, menos dano em seres de luz, menos dano recebido da luz; "casca grossa" (aguenta mortes e escolhas duras); pode adquirir poderes de luz.
 - Alta demais: mais dano em seres de luz, mais dano recebido da luz; empatia e facilidade social, mas apego. Dano em humanos: menor ou igual (a definir).
 - Faixa média: sem efeito. Multiplicadores numéricos a definir.
-- Pouca humanidade dá vantagens poderosas (sem escrúpulos), mas com desvantagens que façam sentido.
+- Princípio: nenhuma faixa é só vantagem; toda vantagem poderosa vem com uma desvantagem coerente com a faixa (sem escrúpulos, mas com custo que faça sentido).
 
 ## Talentos
 - Ganhos automaticamente ao atingir requisitos de atributo e nível; lista oculta.
+- Os requisitos de HUM usam faixas, não valores numéricos (a HUM é oculta e por faixas).
 - Talentos ligados à HUM são **condicionais**, simbolizando o momento vivido, sem o jogador saber que está sob efeito de HUM alta ou baixa.
 - Exemplos fictícios (ilustrativos, não são talentos reais):
   - Golpe Poderoso (FOR 5, Nível 2)
-  - Mente Fria (HUM 4, Nível 3)
-  - Conhecimento Proibido (AST 4, HUM 2, Nível 4)
+  - Mente Fria (faixa de HUM a definir, Nível 3)
+  - Conhecimento Proibido (AST 4, faixa de HUM a definir, Nível 4)
 
 ## Progressão
 - 8 níveis; XP fixo e único por evento.
 - Ganhar nível é recompensa importante: ritmo e balanceamento precisam de atenção.
+- Loot: ainda não definido, mas o jogo não terá grind. Sugestão (não validada): loot fixo.
 
 ## Combate
 
 ### Estrutura
-- 1v1; rounds com turno para todos, por iniciativa rolada a cada rodada (AST). Iniciativa mantida (decisão 29); peso baixo em simulação simplificada, a reavaliar com dano e PV reais (ver referência abaixo).
+- 1v1; rounds com turno para todos, por iniciativa rolada a cada rodada (AST). Iniciativa mantida (decisão 29), a reavaliar com dano e PV reais.
+- Preocupação a verificar: no 1v1, quem age primeiro pode ter vantagem; repensar o peso da iniciativa depois de definir dano e PV.
 - Inimigos: tabela ponderada; chefes com regras condicionais.
 - Combate contra humanos e contra seres de luz.
-- Derrota: ver decisão 7 em `01-decisoes.md`.
+- Derrota e save: ver decisão 7 em `01-decisoes.md`.
 
 ### Combate narrativo (decisão 24; não validado)
 - O menu tem ações com **rótulo mecânico** fixo (ex.: `[Atacar]`), sempre na mesma posição. O efeito depende do rótulo, nunca do texto.
 - A frase do menu descreve a **intenção** e usa só estado visível (PV, etiquetas, arma, hora do dia); nunca vaza a HUM oculta. O resultado (falha, custo, pleno) é narrado em texto próprio, após a rolagem.
-- **Etiquetas de cena** são rótulos nos dados da cena, combináveis, que o código lê para: ajustar D ou modificadores, liberar **ações de cena** (extras, só naquela luta, rótulo `[cena]`), tornar uma ação indisponível (com motivo visível) e escolher fragmentos de texto. Grupos propostos: ambiente, estado do jogador, estado do inimigo, histórico (flags de escolhas passadas), narrativa.
+- **Etiquetas de cena** são rótulos nos dados da cena, combináveis, que o código lê para: ajustar D ou modificadores, liberar **ações de cena** (extras, só naquela luta, rótulo `[cena]`), tornar uma ação indisponível (com motivo visível) e escolher fragmentos de texto. Grupos propostos: ambiente, estado do jogador, estado do inimigo, histórico (flags de escolhas passadas), narrativa. Cada etiqueta do jogo precisa de definição exata (ver `05-pendencias.md`).
 - **Texto gerado** (frases do menu e sabor): no máximo 1 fragmento de estado e 1 de ambiente por frase, escolhidos por prioridade fixa; frase de até ~20 palavras; variantes por fragmento para evitar repetição.
 - **Escrito à mão:** abertura da luta (continua a cena anterior), textos de resultado das ações principais, ponte entre rounds (o que o inimigo faz, o que muda na cena) e beats.
-- **Beats:** pausas entre rounds com diálogo e testes simples ou compostos, só por gatilho do autor (abertura, PV em 50%, evento de cena, etiqueta nova), uma vez cada, sem custo de ação. Resultados só de uma lista fechada: marcador de vantagem, iniciativa, etiqueta nova, PV pequeno, mudança oculta de HUM e fim da luta. Falha em beat sempre tem custo. Fim da luta por diálogo rende o mesmo XP (decisão 2), sem punir a via pacífica.
+- **Beats:** pausas entre rounds com diálogo e testes simples ou compostos, só por gatilho do autor (abertura, PV em 50%, evento de cena, etiqueta nova), uma vez cada, sem custo de ação. Resultados só de uma lista fechada: etiqueta de vantagem (ex.: Brecha), iniciativa, etiqueta nova, PV pequeno, mudança oculta de HUM e fim da luta. Falha em beat sempre tem custo. Fim da luta por diálogo rende o mesmo XP (decisão 2), sem punir a via pacífica.
 - O histórico entra como **estado inicial** da luta (ex.: poupou o inimigo antes, chegou ferido).
 - Lutas em menor número e mais densas.
+- O **anúncio de golpes** funciona de forma sistemática (habilita Esquivar), mas pesa mais pelo efeito narrativo e imersivo; não contradiz o pilar "o jogo não leva pela mão".
 
 ### Fluxo do round (decisões 26, 28 e 29; não validado)
 1. O inimigo sorteia sua ação na tabela ponderada; se for perigosa, ela é **anunciada em prosa** (intenção anunciada).
-2. O jogador declara um **menor** opcional (no máximo um) e uma **ação**.
+2. O jogador declara uma **ação bônus** opcional (no máximo uma) e uma **ação**.
 3. Rola-se a iniciativa (AST), a cada round.
-4. Na ordem da iniciativa, cada um resolve seu turno. No turno do jogador, o menor resolve **antes** da ação.
+4. Na ordem da iniciativa, cada um resolve seu turno. No turno do jogador, a ação bônus resolve **antes** da ação.
 5. Esquivar e Aguentar resolvem quando o golpe do inimigo resolve, independentemente da ordem.
 6. Ponte narrativa entre rounds.
 
 ### Ações do turno (decisões 26 e 28; não validado)
-- **Ações (uma por round):** Atacar, Esquivar, Aguentar.
+- **Ações (uma por round):** Atacar, Esquivar, Aguentar ou uma **ação de cena** (Fugir, emboscada etc.). Toda ação de cena gasta a ação do round.
 - **Atacar** (FOR ou DES conforme a arma): dano; a arma define o efeito de custo e de pleno.
-- **Esquivar** (DES): só contra golpe anunciado esquivável. Sucesso evita o golpe; custo deixa Brecha em você; pleno dá Brecha ao inimigo. Falha: o golpe é resolvido normalmente.
+- **Esquivar** (DES): só contra golpe anunciado esquivável. Em custo ou pleno, evita o golpe: no custo, deixa a etiqueta Brecha em você; no pleno, aplica Brecha ao inimigo. Falha: o golpe é resolvido normalmente.
 - **Aguentar** (CON): só com condição ativa em você (ex.: Ofuscado, ilustrativo). Custo remove a condição; pleno remove e ignora o próximo efeito colateral.
-- **Menor (opcional, no máximo um por round):**
-  - **Estudar** (AST): só contra ações não anunciadas (chefes). Custo: Brecha no inimigo. Pleno: revela a próxima ação e ativa uma etiqueta oculta do inimigo (prevista no orçamento da luta, sem texto novo de ação de cena). Etiquetas podem alterar o D (ex.: Luz forte: D+2).
+- **Ação bônus (opcional, no máximo uma por round):**
+  - **Estudar** (AST): vale contra qualquer inimigo, comum ou chefe. Custo: Brecha no inimigo. Pleno: ativa uma etiqueta oculta do inimigo (prevista no orçamento da luta, sem texto novo de ação de cena). Não revela a próxima ação. Etiquetas podem alterar o D (ex.: Luz forte: D+2).
   - **Item:** consumíveis (inventário: cura, remoção de efeitos, outros) ou contextuais (itens da cena, via etiquetas). Sempre funcionam. Outros itens existem só na narrativa. Itens são complementares, não definidores (proposta: contextuais contam no orçamento de ações de cena; consumíveis raros; efeito nunca acima do pleno da ação equivalente).
 - **Fugir:** só como ação de cena (etiqueta de rota de fuga); impossível contra chefes.
 - **Regra para inimigos (proposta, a calibrar no ponto 5):** o golpe anunciado deve valer pelo menos o dobro do golpe normal; abaixo disso, Esquivar não compensa frente a Atacar.
-- **Brecha** (proposta): marcador em qualquer personagem; o próximo ataque contra quem o tem ganha +2, e o marcador é consumido ao atacar. Valor a confirmar com o dano.
-- **Armas por famílias com traço** (proposta, não validada): cada família define o que custo e pleno significam no ataque. Ilustração: Leve (DES; custo: dano −1; pleno: Brecha no alvo), Pesada (FOR; custo: Brecha em você; pleno: dano +1), Distância (DES; custo: gasta munição; pleno: próximo ataque inimigo −1).
+- **Brecha** (etiqueta; proposta): pode ser aplicada ao jogador ou ao inimigo. O efeito exato ainda não está definido; sugestão inicial: +2 de ataque contra quem está com a etiqueta. Duração, consumo e valor a confirmar com o dano.
+- **Armas por famílias com traço** (proposta, não validada): cada família define o que custo e pleno significam no ataque. Ilustração: Leve (DES; custo: dano −1; pleno: Brecha no alvo), Pesada (FOR; custo: Brecha em você; pleno: dano +1), Distância (DES; custo: gasta munição; pleno: próximo ataque inimigo −1, na rolagem ou no dano, a definir).
 
 ### Emboscada (decisão 27; não validado)
 - Existe só quando a cena tem a etiqueta correspondente (ação de cena do jogador ou marca do autor para o inimigo). O jogador não embosca chefes; emboscada de chefe contra o jogador é abertura escrita à mão, sem teste.
-- **Jogador emboscando:** teste composto (AST + atributo da abordagem: DES furtiva, FOR bruta, CON paciente). Pleno: golpe de abertura com Brecha. Custo: golpe de abertura sem Brecha. Falha: o inimigo percebe e age primeiro no round 1, sem rolar iniciativa. O jogador pode ignorar a emboscada e usar Atacar normal.
-- **Inimigo emboscando:** só quando o autor marca; teste simples de AST do jogador, com D vindo das etiquetas (escuro, barulho, luz forte, inimigo furtivo). Pleno: Brecha no inimigo. Custo: luta normal. Falha: golpe de abertura do inimigo com Brecha. Basta escrever duas aberturas por emboscada (normal e emboscado).
+- **Jogador emboscando:** teste composto (AST + atributo da abordagem: DES furtiva, FOR bruta, CON paciente). Pleno: golpe de abertura com a etiqueta Brecha no inimigo. Custo: golpe de abertura sem Brecha. Falha: o inimigo percebe e age primeiro no round 1, sem rolar iniciativa. O jogador pode ignorar a emboscada e usar Atacar normal.
+- **Inimigo emboscando:** só quando o autor marca; teste simples de AST do jogador, com D vindo das etiquetas (escuro, barulho, luz forte, inimigo furtivo). Pleno: Brecha no inimigo. Custo: luta normal. Falha: golpe de abertura do inimigo com Brecha em você. Basta escrever duas aberturas por emboscada (normal e emboscado).
 - Gancho temático (ilustrativo): seres de luz denunciam a posição no escuro (D menor para detectá-los à noite) e cegam de dia (D maior para o jogador).
 - Valor do golpe de abertura: a definir no ponto 5.
 
-### Referência de simulação: peso da iniciativa (decisão 29; não validado)
-Modelo simplificado: os dois só usam Atacar, mod 0, D7, custo = 1 de dano, pleno = 2 de dano + Brecha (+2 no próximo ataque contra o alvo), PV iguais, iniciativa rolada por round (2d6 + mod AST de cada lado), 60 mil lutas por linha. Chance de vitória (%) do lado com mais AST:
-
-| | PV 10 (≈10 rounds) | PV 6 (≈6 rounds) | PV 4 (≈4 rounds) |
-|---|---|---|---|
-| Sempre primeiro (extremo) | 54,2 | 55,5 | 57,1 |
-| AST igual | 50,0 | 49,8 | 50,0 |
-| AST +1 | 50,6 | 50,8 | 51,7 |
-| AST +2 | 51,8 | 52,1 | 53,0 |
-| AST +3 | 52,6 | 53,1 | 54,4 |
-| Resolução simultânea (empate) | 45,6 (7,9) | 44,7 (10,4) | 43,0 (13,5) |
-
-Leitura: o peso da ordem cresce em lutas curtas; AST dá pouco por iniciativa. Ação dupla entre rounds (50% das viradas) dá o mesmo número esperado de ações aos dois lados. Limites: sem anúncio, golpe de dano maior, chefes nem defesa. Repetir com o sistema completo.
+### Simulações
+Ainda não há simulações. Simulações de balanceamento só serão feitas depois de o funcionamento do sistema estar completamente validado, em escala menor, como apoio ao balanceamento.
 
 ### A definir
-Dano, defesa e PV (ponto 5: interpretação do ataque e da defesa, dano e PV, multiplicadores da HUM), valor da Brecha, armas, golpe de abertura da emboscada, catálogo de etiquetas e orçamento por tipo de luta. Detalhes em `05-pendencias.md`.
+Dano, defesa e PV (ponto 5: interpretação do ataque e da defesa, dano e PV, multiplicadores da HUM), valor e definição exata da Brecha e de cada etiqueta, armas, golpe de abertura da emboscada, catálogo de etiquetas e orçamento por tipo de luta. Detalhes em `05-pendencias.md`.

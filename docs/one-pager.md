@@ -1,6 +1,6 @@
 # One-Pager: Ofuscados *(título provisório)*
 
-*Versão 0.1 · 28/11/2026 (linha do sistema atualizada em 05/12/2026)*
+*Versão 0.1 · 28/11/2026 (linha do sistema atualizada em 05/12/2026; fantasia do jogador e escopo atualizados em 08/12/2026)*
 
 **Gênero:** RPG de texto single player, dark fantasy com horror cósmico
 **Plataforma:** navegador (mobile-first), 100% texto, save local automático
@@ -16,7 +16,7 @@ Um evento inexplicável transformou muitas pessoas em seres de luz. Quem se perd
 
 ## Fantasia do jogador
 
-Sobreviver sem ser herói, decidir sem saber o que é certo e sentir a própria humanidade se desgastar (ou resistir) sem que o jogo diga o que está acontecendo.
+Sobreviver sem ser herói, decidir sem saber o que é certo e viver o roleplay que quiser (resistir, abraçar a luz ou simplesmente reagir ao mundo), sentindo a própria humanidade mudar sem que o jogo diga o que está acontecendo.
 
 ## Loop central
 
@@ -41,7 +41,7 @@ Lovecraft e a ficção científica soviética (Solaris, Stalker, Dostoiévski) p
 
 ## Escopo
 
-~6 horas, 8 níveis, múltiplos finais. Protótipo de ~2 horas (níveis 1 a 3).
+~6 horas, 8 níveis, múltiplos finais. Protótipo de 1 cena e 1 combate; alpha de ~2 horas (níveis 1 a 3).
 
 ## Fora de escopo
 

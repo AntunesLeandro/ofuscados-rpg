@@ -2,6 +2,37 @@
 
 Diário curto do que foi feito e decidido, do mais recente para o mais antigo.
 
+## 2026-12-08
+
+- Terminologia: "menor" passa a ser "ação bônus" em todos os documentos (decisões 26 e 28, `02-sistema.md`, `05-pendencias.md`). Estudar e Item são ações bônus.
+- Estudar vale contra qualquer inimigo, comum ou chefe, e não revela a próxima ação (decisões 26 e 28).
+- Ações de cena gastam a ação do round (decisão 28).
+- Brecha passa a ser uma etiqueta aplicável ao jogador ou ao inimigo, com efeito exato a definir (sugestão inicial: +2 de ataque contra quem a tem). Nova pendência: definir exatamente cada etiqueta do jogo (decisões 26 e 27, `02-sistema.md`, `05-pendencias.md`).
+- Decisão 11 (transformação só na cena final) removida: não existe transformação garantida; é elemento narrativo em aberto. `03-narrativa.md` e a fantasia do jogador no `one-pager.md` ajustados.
+- Decisão 7 reescrita: save local automático; derrota em algumas lutas segue a história de forma diferente e em outras leva à morte do personagem, com fim de jogo e deleção do save (formato ainda não 100% definido; não validado). Nova pendência sobre o formato do save.
+- Licenças: dados mecânicos passam a seguir a GPL-3.0; somente os elementos artísticos (principalmente a narrativa) seguem a CC BY-NC-SA 4.0. Decisão 13 marcada como substituída; decisões 16 e 17 atualizadas; `README.md`, `LICENSE-CONTENT.md` e `04-tecnico.md` ajustados. Nova pendência para aplicar a divisão arquivo a arquivo.
+- Cabeçalho do `01-decisoes.md`: decisões "(não validado)" são passíveis de rediscussão e reavaliação; a seção "Decisões fechadas" passou a se chamar "Decisões". Marcação "(não validado)" e data de atualização acrescentadas à decisão 22.
+- Simulação da iniciativa: removida a tabela de 60 mil lutas do `02-sistema.md` e os números da decisão 29. Simulações só depois de o sistema estar completamente validado, em escala menor.
+- Correção da "Leitura" da tabela de probabilidades (25% a 44% das rolagens, ~36% a ~90% dos acertos).
+- `02-sistema.md`: removido o resíduo sobre "pouca humanidade"; requisitos de HUM nos talentos ilustrativos passam a usar faixas; esclarecido que Esquivar evita o golpe em custo ou pleno; soma final ≈ 17 supõe 7 subidas (nível 1 ao 8).
+- Pendências: removidos "Avaliar custo de IA para NPCs" e "Definir como o jogador define a HUM inicial" (já decidido; virou item de narrativa); fundidos os dois itens de multiplicadores da HUM; novos itens para loot (sugestão: fixo, sem grind), alpha e transformação.
+- Protótipo passa a ser 1 cena e 1 combate; a versão estendida de ~2h (níveis 1 a 3) é a alpha (`00-visao.md`, `one-pager.md`).
+- O anúncio de golpes é registrado como recurso sistemático de peso narrativo e imersivo, sem contradizer o pilar "o jogo não leva pela mão".
+
+## 2026-12-07
+
+*Entrada registrada em 08/12/2026.*
+
+- Decisões 26 a 29 em `01-decisoes.md`: ações do turno, emboscada e escalas de D, economia de ação e iniciativa mantida.
+- `02-sistema.md` e `05-pendencias.md` atualizados com o fluxo do round, as ações, a emboscada e os pontos 5a a 5c em andamento.
+
+## 2026-12-06
+
+*Entrada registrada em 08/12/2026.*
+
+- Decisões 24 e 25 em `01-decisoes.md`: combate narrativo (etiquetas de cena, texto gerado e escrito à mão, beats) e conceito de design (atrair leitores, além de jogadores).
+- `02-sistema.md` e `05-pendencias.md` atualizados.
+
 ## 2026-12-05
 
 - Sistema de dados fechado: 2d6 + modificador contra Dificuldade, com resultado de três níveis (decisão 20).

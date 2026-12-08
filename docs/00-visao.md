@@ -6,7 +6,7 @@
 - **Título:** Ofuscados (provisório)
 - **Gênero:** RPG de texto para navegador, single player, 100% texto
 - **Tom:** dark fantasy melancólico e desesperançoso; sem personagens 100% bons ou maus
-- **Escopo:** mediano (~6h de jogo, 8 níveis, múltiplos finais); protótipo de ~2h (níveis 1 a 3); pode começar menor
+- **Escopo:** mediano (~6h de jogo, 8 níveis, múltiplos finais); protótipo de 1 cena e 1 combate; alpha de ~2h (níveis 1 a 3); pode começar menor
 - **Resumo executivo:** ver `one-pager.md` (logline, loop central, pilares e fora de escopo)
 - **Salvamento:** local, no navegador
 

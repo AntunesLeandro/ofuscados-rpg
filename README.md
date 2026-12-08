@@ -37,10 +37,10 @@ O projeto usa duas licenças, conforme o tipo de material:
 
 | Material | Onde | Licença |
 |---|---|---|
-| **Código** | `src/`, `tools/` | [GPL-3.0](LICENSE). Livre para usar, estudar e modificar; derivados devem permanecer abertos sob a mesma licença |
-| **Conteúdo** (texto, roteiro, documentação, dados narrativos, arte) | `docs/`, `data/`, `art/` | [CC BY-NC-SA 4.0](LICENSE-CONTENT.md). Livre para compartilhar e adaptar com atribuição, **sem fins comerciais** e sob a mesma licença |
+| **Código e dados mecânicos** (regras, atributos, talentos, inimigos, itens) | `src/`, `tools/` e os dados mecânicos em `data/` | [GPL-3.0](LICENSE). Livre para usar, estudar e modificar; derivados devem permanecer abertos sob a mesma licença |
+| **Elementos artísticos** (principalmente a narrativa: texto, roteiro, textos de cena; também a arte e qualquer outro conteúdo artístico) | `art/`, os textos narrativos em `data/` e a documentação narrativa em `docs/` | [CC BY-NC-SA 4.0](LICENSE-CONTENT.md). Livre para compartilhar e adaptar com atribuição, **sem fins comerciais** e sob a mesma licença |
 
-O conteúdo pode ser retransmitido apenas sem fins lucrativos. Detalhes em [`LICENSE-CONTENT.md`](LICENSE-CONTENT.md).
+Os elementos artísticos podem ser retransmitidos apenas sem fins lucrativos. Arquivos que misturem os dois tipos indicam a separação em cabeçalho. Detalhes em [`LICENSE-CONTENT.md`](LICENSE-CONTENT.md).
 
 ## Uso de IA
 
