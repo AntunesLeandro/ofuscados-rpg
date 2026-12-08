@@ -19,6 +19,20 @@ Diário curto do que foi feito e decidido, do mais recente para o mais antigo.
 - Protótipo passa a ser 1 cena e 1 combate; a versão estendida de ~2h (níveis 1 a 3) é a alpha (`00-visao.md`, `one-pager.md`).
 - O anúncio de golpes é registrado como recurso sistemático de peso narrativo e imersivo, sem contradizer o pilar "o jogo não leva pela mão".
 
+*Segunda rodada de correções, no mesmo dia:*
+
+- Nova seção "Roteiro do sistema" em `05-pendencias.md`, com os pontos 1 a 6 citados nas decisões e na documentação (por exemplo, "ponto 5" na decisão 29).
+- Terminologia de etiquetas: etiqueta de cena, etiqueta de status e etiqueta de histórico; referências atualizadas em `01-decisoes.md`, `02-sistema.md` e `05-pendencias.md`.
+- Emboscada passa a ser ação gratuita, antes do round 1 (decisões 27 e 28 e `02-sistema.md`).
+- Fugir: teste condicional ao contexto narrativo, com atributos (um ou dois) e dificuldade variáveis (decisão 26 e `02-sistema.md`).
+- HUM baixa demais ou alta demais fazem o personagem adquirir ou perder talentos automaticamente; "adquirir poderes de luz" pode ou não ser uma transformação parcial (decisão 8, `02-sistema.md` e `03-narrativa.md`). Nova pendência.
+- Ciclo dia/noite: a passagem ainda não está definida; sugestão de definição narrativa pelo autor (decisão 12, `03-narrativa.md` e `05-pendencias.md`).
+- Todas as decisões em vigor marcadas "(não validado)", e cabeçalho do `01-decisoes.md` reescrito: nenhuma decisão foi validada até agora.
+- Decisão 3 ajustada: outros personagens (aliados ou não) podem influenciar o combate, sem ter turno no round; ajustes em `00-visao.md`, `one-pager.md`, `02-sistema.md` e `03-narrativa.md`.
+- Linha da soma −1 acrescentada à tabela do teste composto.
+- Nova pendência sobre a licença dos documentos de `docs/` que não são mecânicos nem artísticos e sobre a combinação GPL e CC no jogo empacotado.
+- Changelog: removida a citação ao "sistema v0.2" (arquivo inexistente) na entrada de 28/11.
+
 ## 2026-12-07
 
 *Entrada registrada em 08/12/2026.*
@@ -51,4 +65,4 @@ Diário curto do que foi feito e decidido, do mais recente para o mais antigo.
 - Repositório criado.
 - One-pager v0.1 adicionado (`docs/one-pager.md`).
 - Licenciamento definido: código sob GPL-3.0; conteúdo sob CC BY-NC-SA 4.0.
-- GDD v1.0.0 (esboço) em revisão; sistema v0.2 em elaboração.
+- GDD v1.0.0 (esboço) em revisão.

@@ -24,12 +24,13 @@ Cada cena tem versão de dia ou de noite, conforme o momento em que o jogador en
 - Noite: explorar, conversar, saquear, descansar.
 - Dia: esconder-se, gastar recursos, enfrentar a luz.
 - (Loop central descrito no `one-pager.md` v0.1.)
+- A passagem do ciclo dia/noite ainda não está definida; sugestão (não validada): definida narrativamente pelo autor.
 
 ## Diretrizes de escrita
 - Mensagem sutil, nada direta; sem linguajar robusto.
 - Provocar reflexão (economia, sociedade, política, cultura, história), sem mensagem política direta.
 - Jogo 100% texto, com substância narrativa suficiente para estimular a imaginação.
-- Cenas de luta sugerem outros personagens presentes, mesmo com combate 1v1.
+- Cenas de luta sugerem outros personagens presentes, mesmo com combate 1v1; eles podem influenciar o combate (de forma narrativa ou sistemática, por exemplo aplicando etiquetas de cena ou de status), mas sem ter turno no round.
 - Sensação old school: sem facilitações. O anúncio de golpes no combate é um recurso sistemático com forte peso narrativo e imersivo, e não contradiz esta diretriz.
 - Easter eggs no jogo ou no código-fonte.
 
@@ -37,6 +38,8 @@ Cada cena tem versão de dia ou de noite, conforme o momento em que o jogador en
 - Nome dos seres de luz.
 - Protagonista: nome fixo ou escolhido pelo jogador.
 - Se e como o jogador se transforma em ser de luz.
+- A passagem do ciclo dia/noite.
+- O que significa "adquirir poderes de luz" (pode ou não ser uma transformação parcial).
 
 ## Estrutura (a definir)
 Atos, locais, personagens, chefes e cenas-chave: ver `05-pendencias.md`.

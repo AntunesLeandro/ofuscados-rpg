@@ -45,7 +45,7 @@ Lovecraft e a ficção científica soviética (Solaris, Stalker, Dostoiévski) p
 
 ## Fora de escopo
 
-Multiplayer, combate em grupo ou com aliados controláveis, IA complexa de NPCs, mapa aberto, grinding, mensagem explícita ou doutrinária.
+Multiplayer, combate em grupo (outros personagens podem influenciar o combate, mas sem turno no round), IA complexa de NPCs, mapa aberto, grinding, mensagem explícita ou doutrinária.
 
 ## Pilares
 

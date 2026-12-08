@@ -21,7 +21,7 @@ Inversão luz/trevas: a luz é perigosa e a escuridão é segura. Um evento tran
 5. **Easter eggs**, no jogo ou no código-fonte.
 
 ## Fora de escopo
-Multiplayer, combate em grupo ou com aliados controláveis, IA complexa de NPCs, mapa aberto, grinding, mensagem explícita ou doutrinária.
+Multiplayer, combate em grupo (outros personagens podem influenciar o combate, mas sem turno no round), IA complexa de NPCs, mapa aberto, grinding, mensagem explícita ou doutrinária.
 
 > Os pilares do `one-pager.md` (v0.1) são uma versão mais detalhada e com "o que proíbe"; os dois conjuntos precisam ser reconciliados (ver `05-pendencias.md`).
 

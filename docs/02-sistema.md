@@ -26,6 +26,7 @@ Leitura: com D7, efeitos de custo ocorrem em 25% a 44% das rolagens, o que equiv
 |---|---|---|---|
 | −4 | 97,2% | 2,8% | 0% |
 | −2 | 83,3% | 16,7% | 0% |
+| −1 | 72,2% | 25,0% | 2,8% |
 | 0 | 58,3% | 33,4% | 8,3% |
 | +1 | 41,7% | 41,7% | 16,7% |
 | +2 | 27,8% | 44,4% | 27,8% |
@@ -46,15 +47,16 @@ Premissa a revisar: a escala foi centrada em atributo médio ≈ 3,5, mas a méd
 | Sigla | Função | Empecilho se for 1 ou 2 (exemplo) |
 |---|---|---|
 | FOR | Armas pesadas, carga, proezas, intimidação | Sem armas de duas mãos; poucos slots de inventário |
-| DES | Armas leves e de distância, esquiva, fuga, furto | Esquiva e fuga com D maior; sem armas de distância |
+| DES | Armas leves e de distância, esquiva, fuga, furto | Esquiva com D maior (e fuga, quando o teste usar DES); sem armas de distância |
 | AST | Iniciativa, percepção, lábia, conhecimento, ações táticas | Emboscada automática contra você; pistas e opções de cena não aparecem |
 | CON | PV, resistência, recuperação, estabilidade | PV baixo; adoece e se esgota mais rápido |
 
 ## HUMANIDADE
 - Atributo oculto, por faixas (baixa demais, média, alta demais). Sobe e desce por escolhas durante o jogo. O valor e a trilha de mudança são ocultos.
-- Baixa demais: mais dano em humanos, menos dano em seres de luz, menos dano recebido da luz; "casca grossa" (aguenta mortes e escolhas duras); pode adquirir poderes de luz.
+- Baixa demais: mais dano em humanos, menos dano em seres de luz, menos dano recebido da luz; "casca grossa" (aguenta mortes e escolhas duras); pode adquirir poderes de luz (o que pode ou não ser uma transformação parcial; a definir narrativamente).
 - Alta demais: mais dano em seres de luz, mais dano recebido da luz; empatia e facilidade social, mas apego. Dano em humanos: menor ou igual (a definir).
 - Faixa média: sem efeito. Multiplicadores numéricos a definir.
+- Para o sistema, HUM baixa demais ou alta demais fazem o personagem adquirir ou perder talentos automaticamente (ver Talentos e decisão 10).
 - Princípio: nenhuma faixa é só vantagem; toda vantagem poderosa vem com uma desvantagem coerente com a faixa (sem escrúpulos, mas com custo que faça sentido).
 
 ## Talentos
@@ -74,7 +76,7 @@ Premissa a revisar: a escala foi centrada em atributo médio ≈ 3,5, mas a méd
 ## Combate
 
 ### Estrutura
-- 1v1; rounds com turno para todos, por iniciativa rolada a cada rodada (AST). Iniciativa mantida (decisão 29), a reavaliar com dano e PV reais.
+- 1v1; rounds com turno para o jogador e para o inimigo, por iniciativa rolada a cada rodada (AST). Outros personagens presentes (aliados ou não) podem influenciar o combate, de forma narrativa ou sistemática (por exemplo, aplicando etiquetas de cena ou de status), mas sem turno no round (decisão 3). Iniciativa mantida (decisão 29), a reavaliar com dano e PV reais.
 - Preocupação a verificar: no 1v1, quem age primeiro pode ter vantagem; repensar o peso da iniciativa depois de definir dano e PV.
 - Inimigos: tabela ponderada; chefes com regras condicionais.
 - Combate contra humanos e contra seres de luz.
@@ -82,12 +84,12 @@ Premissa a revisar: a escala foi centrada em atributo médio ≈ 3,5, mas a méd
 
 ### Combate narrativo (decisão 24; não validado)
 - O menu tem ações com **rótulo mecânico** fixo (ex.: `[Atacar]`), sempre na mesma posição. O efeito depende do rótulo, nunca do texto.
-- A frase do menu descreve a **intenção** e usa só estado visível (PV, etiquetas, arma, hora do dia); nunca vaza a HUM oculta. O resultado (falha, custo, pleno) é narrado em texto próprio, após a rolagem.
-- **Etiquetas de cena** são rótulos nos dados da cena, combináveis, que o código lê para: ajustar D ou modificadores, liberar **ações de cena** (extras, só naquela luta, rótulo `[cena]`), tornar uma ação indisponível (com motivo visível) e escolher fragmentos de texto. Grupos propostos: ambiente, estado do jogador, estado do inimigo, histórico (flags de escolhas passadas), narrativa. Cada etiqueta do jogo precisa de definição exata (ver `05-pendencias.md`).
+- A frase do menu descreve a **intenção** e usa só estado visível (PV, etiquetas de cena e de status visíveis, arma, hora do dia); nunca vaza a HUM oculta. O resultado (falha, custo, pleno) é narrado em texto próprio, após a rolagem.
+- **Etiquetas** são rótulos que o código lê para ajustar D ou modificadores, liberar **ações de cena** (extras, só naquela luta, rótulo `[cena]`), tornar uma ação indisponível (com motivo visível) e escolher fragmentos de texto. Há três tipos: **etiqueta de cena** (marca a cena, nos dados da cena: escuro, barulho, Luz forte, rota de fuga), **etiqueta de status** (status no jogador ou no inimigo: Brecha, condições, características ocultas do inimigo) e **etiqueta de histórico** (acontecimentos narrativos e flags de escolhas passadas). Combináveis; as etiquetas de cena somam ~15, por tipo de efeito (decisão 24). Cada etiqueta do jogo precisa de definição exata (ver `05-pendencias.md`).
 - **Texto gerado** (frases do menu e sabor): no máximo 1 fragmento de estado e 1 de ambiente por frase, escolhidos por prioridade fixa; frase de até ~20 palavras; variantes por fragmento para evitar repetição.
 - **Escrito à mão:** abertura da luta (continua a cena anterior), textos de resultado das ações principais, ponte entre rounds (o que o inimigo faz, o que muda na cena) e beats.
-- **Beats:** pausas entre rounds com diálogo e testes simples ou compostos, só por gatilho do autor (abertura, PV em 50%, evento de cena, etiqueta nova), uma vez cada, sem custo de ação. Resultados só de uma lista fechada: etiqueta de vantagem (ex.: Brecha), iniciativa, etiqueta nova, PV pequeno, mudança oculta de HUM e fim da luta. Falha em beat sempre tem custo. Fim da luta por diálogo rende o mesmo XP (decisão 2), sem punir a via pacífica.
-- O histórico entra como **estado inicial** da luta (ex.: poupou o inimigo antes, chegou ferido).
+- **Beats:** pausas entre rounds com diálogo e testes simples ou compostos, só por gatilho do autor (abertura, PV em 50%, evento de cena, etiqueta nova), uma vez cada, sem custo de ação. Resultados só de uma lista fechada: etiqueta de status de vantagem (ex.: Brecha), iniciativa, etiqueta de status nova, PV pequeno, mudança oculta de HUM e fim da luta. Falha em beat sempre tem custo. Fim da luta por diálogo rende o mesmo XP (decisão 2), sem punir a via pacífica.
+- As etiquetas de histórico e de status entram como **estado inicial** da luta (ex.: poupou o inimigo antes, etiqueta de histórico; chegou ferido, etiqueta de status).
 - Lutas em menor número e mais densas.
 - O **anúncio de golpes** funciona de forma sistemática (habilita Esquivar), mas pesa mais pelo efeito narrativo e imersivo; não contradiz o pilar "o jogo não leva pela mão".
 
@@ -100,22 +102,22 @@ Premissa a revisar: a escala foi centrada em atributo médio ≈ 3,5, mas a méd
 6. Ponte narrativa entre rounds.
 
 ### Ações do turno (decisões 26 e 28; não validado)
-- **Ações (uma por round):** Atacar, Esquivar, Aguentar ou uma **ação de cena** (Fugir, emboscada etc.). Toda ação de cena gasta a ação do round.
+- **Ações (uma por round):** Atacar, Esquivar, Aguentar ou uma **ação de cena** (Fugir etc.). Toda ação de cena gasta a ação do round, exceto a emboscada, que é gratuita e ocorre antes do round 1 (ver Emboscada).
 - **Atacar** (FOR ou DES conforme a arma): dano; a arma define o efeito de custo e de pleno.
-- **Esquivar** (DES): só contra golpe anunciado esquivável. Em custo ou pleno, evita o golpe: no custo, deixa a etiqueta Brecha em você; no pleno, aplica Brecha ao inimigo. Falha: o golpe é resolvido normalmente.
-- **Aguentar** (CON): só com condição ativa em você (ex.: Ofuscado, ilustrativo). Custo remove a condição; pleno remove e ignora o próximo efeito colateral.
+- **Esquivar** (DES): só contra golpe anunciado esquivável. Em custo ou pleno, evita o golpe: no custo, deixa a etiqueta de status Brecha em você; no pleno, aplica Brecha ao inimigo. Falha: o golpe é resolvido normalmente.
+- **Aguentar** (CON): só com uma etiqueta de status (condição) ativa em você (ex.: Ofuscado, ilustrativo). Custo remove a condição; pleno remove e ignora o próximo efeito colateral.
 - **Ação bônus (opcional, no máximo uma por round):**
-  - **Estudar** (AST): vale contra qualquer inimigo, comum ou chefe. Custo: Brecha no inimigo. Pleno: ativa uma etiqueta oculta do inimigo (prevista no orçamento da luta, sem texto novo de ação de cena). Não revela a próxima ação. Etiquetas podem alterar o D (ex.: Luz forte: D+2).
-  - **Item:** consumíveis (inventário: cura, remoção de efeitos, outros) ou contextuais (itens da cena, via etiquetas). Sempre funcionam. Outros itens existem só na narrativa. Itens são complementares, não definidores (proposta: contextuais contam no orçamento de ações de cena; consumíveis raros; efeito nunca acima do pleno da ação equivalente).
-- **Fugir:** só como ação de cena (etiqueta de rota de fuga); impossível contra chefes.
+  - **Estudar** (AST): vale contra qualquer inimigo, comum ou chefe. Custo: Brecha no inimigo. Pleno: ativa uma etiqueta de status oculta do inimigo (prevista no orçamento da luta, sem texto novo de ação de cena). Não revela a próxima ação. Etiquetas de cena podem alterar o D (ex.: Luz forte: D+2).
+  - **Item:** consumíveis (inventário: cura, remoção de efeitos, outros) ou contextuais (itens da cena, via etiquetas de cena). Sempre funcionam. Outros itens existem só na narrativa. Itens são complementares, não definidores (proposta: contextuais contam no orçamento de ações de cena; consumíveis raros; efeito nunca acima do pleno da ação equivalente).
+- **Fugir:** só como ação de cena (liberada por uma etiqueta de cena de rota de fuga); impossível contra chefes. O teste de fuga é condicional ao contexto narrativo: os atributos usados (um ou dois) e a dificuldade variam conforme a situação.
 - **Regra para inimigos (proposta, a calibrar no ponto 5):** o golpe anunciado deve valer pelo menos o dobro do golpe normal; abaixo disso, Esquivar não compensa frente a Atacar.
-- **Brecha** (etiqueta; proposta): pode ser aplicada ao jogador ou ao inimigo. O efeito exato ainda não está definido; sugestão inicial: +2 de ataque contra quem está com a etiqueta. Duração, consumo e valor a confirmar com o dano.
+- **Brecha** (etiqueta de status; proposta): pode ser aplicada ao jogador ou ao inimigo. O efeito exato ainda não está definido; sugestão inicial: +2 de ataque contra quem está com a etiqueta. Duração, consumo e valor a confirmar com o dano.
 - **Armas por famílias com traço** (proposta, não validada): cada família define o que custo e pleno significam no ataque. Ilustração: Leve (DES; custo: dano −1; pleno: Brecha no alvo), Pesada (FOR; custo: Brecha em você; pleno: dano +1), Distância (DES; custo: gasta munição; pleno: próximo ataque inimigo −1, na rolagem ou no dano, a definir).
 
 ### Emboscada (decisão 27; não validado)
-- Existe só quando a cena tem a etiqueta correspondente (ação de cena do jogador ou marca do autor para o inimigo). O jogador não embosca chefes; emboscada de chefe contra o jogador é abertura escrita à mão, sem teste.
-- **Jogador emboscando:** teste composto (AST + atributo da abordagem: DES furtiva, FOR bruta, CON paciente). Pleno: golpe de abertura com a etiqueta Brecha no inimigo. Custo: golpe de abertura sem Brecha. Falha: o inimigo percebe e age primeiro no round 1, sem rolar iniciativa. O jogador pode ignorar a emboscada e usar Atacar normal.
-- **Inimigo emboscando:** só quando o autor marca; teste simples de AST do jogador, com D vindo das etiquetas (escuro, barulho, luz forte, inimigo furtivo). Pleno: Brecha no inimigo. Custo: luta normal. Falha: golpe de abertura do inimigo com Brecha em você. Basta escrever duas aberturas por emboscada (normal e emboscado).
+- Existe só quando a cena tem a etiqueta de cena correspondente (ação do jogador ou marca do autor para o inimigo). A emboscada do jogador é uma **ação gratuita, antes do round 1**: não gasta a ação do round. O jogador não embosca chefes; emboscada de chefe contra o jogador é abertura escrita à mão, sem teste.
+- **Jogador emboscando:** teste composto (AST + atributo da abordagem: DES furtiva, FOR bruta, CON paciente). Pleno: golpe de abertura com a etiqueta de status Brecha no inimigo. Custo: golpe de abertura sem Brecha. Falha: o inimigo percebe e age primeiro no round 1, sem rolar iniciativa. O jogador pode ignorar a emboscada e usar Atacar normal.
+- **Inimigo emboscando:** só quando o autor marca; teste simples de AST do jogador, com D vindo das etiquetas de cena (escuro, barulho, luz forte) e de status (inimigo furtivo). Pleno: Brecha no inimigo. Custo: luta normal. Falha: golpe de abertura do inimigo com Brecha em você. Basta escrever duas aberturas por emboscada (normal e emboscado).
 - Gancho temático (ilustrativo): seres de luz denunciam a posição no escuro (D menor para detectá-los à noite) e cegam de dia (D maior para o jogador).
 - Valor do golpe de abertura: a definir no ponto 5.
 
@@ -123,4 +125,4 @@ Premissa a revisar: a escala foi centrada em atributo médio ≈ 3,5, mas a méd
 Ainda não há simulações. Simulações de balanceamento só serão feitas depois de o funcionamento do sistema estar completamente validado, em escala menor, como apoio ao balanceamento.
 
 ### A definir
-Dano, defesa e PV (ponto 5: interpretação do ataque e da defesa, dano e PV, multiplicadores da HUM), valor e definição exata da Brecha e de cada etiqueta, armas, golpe de abertura da emboscada, catálogo de etiquetas e orçamento por tipo de luta. Detalhes em `05-pendencias.md`.
+Dano, defesa e PV (ponto 5 do roteiro em `05-pendencias.md`: interpretação do ataque e da defesa, dano e PV, multiplicadores da HUM), valor e definição exata da Brecha e de cada etiqueta, armas, golpe de abertura da emboscada, catálogo de etiquetas (de cena, de status e de histórico) e orçamento por tipo de luta. Detalhes em `05-pendencias.md`.
